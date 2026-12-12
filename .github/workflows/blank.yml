@@ -35,7 +35,7 @@ jobs:
           sudo apt install npm -y
 
       - name: Install libs
-        run: npm i playwright-real-browser
+        run: npm i puppeteer-real-browser
 
       - name: Run script
         run: node index.js
